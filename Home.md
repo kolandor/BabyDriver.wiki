@@ -9,3 +9,5 @@ A simple game on the **Unity3d** engine
 The game is adapted for all platforms available to the engine, you just need to select the desired target platform and build it.
 
 **Unity version: 2020.1.12f1**
+
+[Try it in BROWSER](https://kolandor.github.io/BabyDriver-WebGL/)
